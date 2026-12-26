@@ -67,16 +67,19 @@ php fc package auto-update
 
 ## Found a wrong word?
 
-[Open an issue](https://github.com/fossasoft/f-commerce-greek/issues) with the page and the text you would write. The words themselves are in the f-commerce repository, under [`languages/greek`](https://github.com/fossasoft/f-commerce/tree/main/languages/greek), and pull requests go there.
+[Open an issue](https://github.com/fossasoft/f-commerce-greek/issues) with the page and the text you would write. The words themselves are here, in [`greek`](greek), and pull requests are welcome.
 
 ## For developers
 
-From the f-commerce repository:
+The texts are in [`greek`](greek). The tool that checks and builds the pack is in the f-commerce repository. Clone both next to each other, then:
 
 ```sh
-node tools/language-pack/pack.mjs check greek
-node tools/language-pack/pack.mjs build greek
+cd f-commerce
+node tools/language-pack/pack.mjs check ../f-commerce-greek/greek   # lists texts that are still missing
+node tools/language-pack/pack.mjs build ../f-commerce-greek/greek   # makes dist/greek.fcmod.zip
 ```
+
+The pack gets the version of that f-commerce. Publish `greek.fcmod.zip` and its `.sha256` in a release here, with the same version as the tag.
 
 To make a pack for another language, see [Make a language pack](https://docs.f-commerce.io/languages).
 
@@ -94,7 +97,7 @@ The extensions that come with the shop are in the [catalog](https://f-commerce.i
 
 ## Licence
 
-[GNU GPL version 3](LICENSE.md). The pack is made by Fossasoft.
+[GNU GPL version 3](LICENSE.md). The pack is made by Fossasoft. The words of the text editor are from CKEditor. The notice about the legal guarantee is the official one of [Regulation (EU) 2025/1960](https://eur-lex.europa.eu/eli/reg_impl/2025/1960/oj), © European Union.
 
 ---
 
