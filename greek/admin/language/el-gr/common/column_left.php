@@ -38,6 +38,7 @@ $_['text_information'] = 'Πληροφορίες';
 $_['text_installer'] = 'Εγκατάσταση επεκτάσεων';
 $_['text_language'] = 'Γλώσσες';
 $_['text_language_editor'] = 'Επεξεργασία κειμένων';
+$_['text_emails'] = 'Email';
 $_['text_layout'] = 'Διατάξεις';
 $_['text_length_class'] = 'Μονάδες μήκους';
 $_['text_localisation'] = 'Τοπικές ρυθμίσεις';
