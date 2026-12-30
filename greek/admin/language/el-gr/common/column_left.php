@@ -111,3 +111,5 @@ $_['text_legal'] = 'Δίκαιο της ΕΕ';
 $_['text_recall'] = 'Ανακλήσεις';
 $_['text_import'] = 'Εισαγωγή';
 $_['text_cookie'] = 'Απαντήσεις για cookies';
+
+$_['text_stock_alerts'] = 'Ειδοποιήσεις αποθέματος';
