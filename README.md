@@ -91,6 +91,7 @@ To make a pack for another language, see [Make a language pack](https://docs.f-c
 | Couriers | [ACS Courier](https://github.com/fossasoft/f-commerce-acs-courier) · [ELTA Courier](https://github.com/fossasoft/f-commerce-elta-courier) |
 | Marketplaces and feeds | [Skroutz](https://github.com/fossasoft/f-commerce-skroutz) · [BestPrice](https://github.com/fossasoft/f-commerce-bestprice) · [Product Feeds](https://github.com/fossasoft/f-commerce-product-feeds) |
 | Analytics and ads | [Google Analytics and Ads](https://github.com/fossasoft/f-commerce-google) · [Meta Pixel](https://github.com/fossasoft/f-commerce-meta) · [TikTok Pixel](https://github.com/fossasoft/f-commerce-tiktok) |
+| Search | [Smart Search](https://github.com/fossasoft/f-commerce-smart-search) |
 | Alerts | [Telegram Alerts](https://github.com/fossasoft/f-commerce-telegram) |
 
 The extensions that come with the shop are in the [catalog](https://f-commerce.io/marketplace).
